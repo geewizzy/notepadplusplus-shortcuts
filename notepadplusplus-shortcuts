@@ -1,0 +1,119 @@
+<!---<*********************************************************************************************************************************************>--->
+<!---< >--->
+This below is style for <li>    *********************
+<!---< >--->
+
+<!DOCTYPE html/>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<link rel="SHORTCUT ICON" href="https://ldx1948.com/0/img/peace-favicon.ico">
+<body background="https://ldx1948.com/0/img/Background-Blue-ish-Black-3528x2000.jpg">
+<body bgcolor="#000000"> <!---< < this will stop the page from flashing white when page is refreshed >--->
+<title>Page Title</title>
+<link rel="stylesheet" href="styles.css">
+<style>li{ list-style: none; text-decoration: none; font-family: Courier New;  font-size:14px; color: #ffffff; padding: 2px;
+} </style>
+<style>a { text-decoration: none; font-family: Courier New;  font-size:14px; color: #ffffff; padding: 2px; }</style>
+<style>a:hover { text-decoration: none;  background-color: #5D8AA8; }</style>
+<base target="_blank">
+
+<style>
+ 
+</style>
+
+<script>
+
+</script>
+<!---<*********************************************************************************************************************************************>--->
+Excel cell = and changes 
+="_" & A2
+="_" & A2
+=A2 & "_"
+
+for both
+="_" & A2 & "_"
+<!---<*********************************************************************************************************************************************>--->
+notepad++ - if a line has 20 characters or less insert this at the beginning of line      ^ - y -
+Regullar Expression
+Find:    ^(.{0,20})$
+Replace: ^ - y -\1
+<!---<*********************************************************************************************************************************************>--->
+notepad++ if a line contains this - https: - then insert a line - above and below
+Find:  ^(.*https:.*)$
+Replace:  \r\n$1\r\n
+<!---<*********************************************************************************************************************************************>--->
+notepad++ - only in a string of the -  https: - remove Single parentheses  -  )
+Regular expression
+Find what: (https:[^\s)]*)\)
+Replace with: $1
+-------------------------------------------------------------------------------
+notepad++ - only in a string of the -  https: - remove both parentheses -   ( )
+Regular expression
+Find what: (?:\G|^.*?https:[^\s]*?)\K[()]
+Replace with: Leave this field completely empty
+<!---<*********************************************************************************************************************************************>--->
+Python Scripts - must be here - use SaveAS - name your script
+.py scripts folder - C:\Users\larry\AppData\Roaming\Notepad++\plugins\config\PythonScript\scripts
+<!---<*********************************************************************************************************************************************>--->
+youtube video - edit
+> ###
+\b(?:\d+:)?\d+:\d+\b
+^(?!.*https:).*###.*(?:\r?\n|$)
+^(?:.*\b(?:\d+:)?\d+:\d+\b.*\r?\n)?.*https:.*
+<!---<*********************************************************************************************************************************************>--->
+Notepad++ - input ----------------------- below/under - or insert new line below  - find in line that has a https: in the line
+change to suit your needs
+
+find - ^(.*https:.*)$
+repl - $1\n-------------------------------------------------------------------------------------------------------
+<!---<*********************************************************************************************************************************************>--->
+notepad++ - Remove all lines that do not have ###
+Reg Exp - Find What: ^(?!.*###).*(\R|\z)
+leave - Replace With:    Blank
+<!---<*********************************************************************************************************************************************>--->
+notepad++ delete all line that have the word   ago   and have up to 15 characters
+^(?=.{1,15}$).*\bago\b.*$
+https://www.google.com/search?q=notepad%2B%2B+delete+all+line+that+have+the+word+++ago+++and+have+up+to+15+characters+&newwindow=1&safe=off&sca_esv=8d9b183a0f85e8f8&sxsrf=AKL5yDg8znVSKIIUCQY3Gh78yffEBSlUXg%3A1794390174017&ei=njj0atguwMKQ8g_al-qZCQ&biw=2867&bih=1015&aep=22&udm=50&ved=2ahUKEwjY9aOn0P-XAxVAIUQIHdqLOpMQteYPegQIBhAX&cs=1&oq=notepad%2B%2B+delete+all+line+that+have+the+word+++ago+++and+have+up+to+15+characters+&gs_lp=Egxnd3Mtd2l6LXNlcnAiUm5vdGVwYWQrKyBkZWxldGUgYWxsIGxpbmUgdGhhdCBoYXZlIHRoZSB3b3JkICAgYWdvICAgYW5kIGhhdmUgdXAgdG8gMTUgY2hhcmFjdGVycyBIxpgEUP0HWIb_A3ACeAGQAQCYAXegAakpqgEENzUuM7gBAcgBAPgBAZgCNKAC6h_CAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICDhAAGOQCGNYEGLAD2AEBwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAg0QIxjwBRieBhiiBxgnwgINECMYogcYngYY8AUYJ8ICDRAAGIAEGIoFGEMYsQPCAgsQABiABBixAxiDAcICChAAGIAEGIoFGEPCAgUQABiABMICCBAAGIAEGLQHwgILEAAYgAQYigUYkQLCAgYQABgWGB7CAggQABgWGB4YCsICCxAAGIAEGIoFGIYDwgIFEAAY7wXCAgUQIRigAcICBRAhGKsCwgIFECEYnwXCAgcQIRgKGKABmAMAiAYBkAYTugYGCAEQARgJkgcENDkuM6AHuusCsgcENDguM7gH4h_CBwcwLjI5LjIzyAeEAYAIAQ&sclient=gws-wiz-serp&mstk=AUtExfCYBQZfYPDFKG0Stj3RbeUASTNh9Jx1Joeifx0o9zboMoMIgtmoJ4YPcccH1U7qa6VleXc8T-6-YWMcuGKcCnxERmYhiwHAikGzaeuBiI4z40QBztOZ5tbOAKYbh16kCR0y11nnTcrmkVvKFrKSovAWX9WwoFArEqfAqy-moPedRZm2OvRWoJ2vsowZPoBmwxYO9OYOgFbh5qMuq_9DZbh_Aip8p0d6GmLgV6DPTxlYthrIiDJ4svkygEy6lk4dX0B9UfMCSDdn-090uoabXfAJIFDRBLKGT4NwEd4E9aTJ3U-BrHUMJdb_TBOsYosBiZHrOeMLxY9xqQ&csuir=1&mtid=4zj0arK9MqzgkPIPu7_koAc
+<!---<*********************************************************************************************************************************************>--->
+notepad++ - if only 2 characters in the line - put a ^ at the beginning
+Find: ^(..)$
+Repl: ^\1
+<!---<*********************************************************************************************************************************************>--->
+
+how to change this htm line to change the color of a certain words - there are 564 lines in the .htm file
+---
+add this to <style>
+<style>a .word-highlight {color: #ff0000;}</style>
+<li> <a href="https://facebook.com "> [ 013 ]- _CEOs Nephew <span class="word-highlight">FIred</span> Me_His $3800 Check Activated a <span class="word-highlight">Patent</span> Reversion Clause!| _Duration: 00:31:04 | Views: 167 </a> </li>
+---
+to change complete sheet
+---
+5. Paste the following into the Find what and Replace with boxes:
+	• Find what:    (<a\b[^>]*>.*?)\b(fired|patent)\b
+	• Replace with: $1<span class="word-highlight">$2</span>
+---
+
+<!---<*********************************************************************************************************************************************>--->
+notepad++ - if possible remove all words that start with #
+Find What:   \s*#\S+
+Leave the Replace with box completely empty
+Regular expression
+
+<!---<*********************************************************************************************************************************************>--->
+Using notepad++
+change all phone numbers like the below - there will be many different numbers
++15759121072
+to
+575-912-1072
+
+Steps in Notepad++
+
+1. Press Ctrl + H to open the Replace window.
+2. In the Find what box, paste:
+\+1(\d{3})(\d{3})(\d{4})
+3. In the Replace with box, paste:
+\1-\2-\3
+4. At the bottom left under Search Mode, select Regular expression.
+5. Click Replace All.
